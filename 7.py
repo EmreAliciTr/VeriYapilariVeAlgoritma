@@ -1,4 +1,3 @@
-# --- Ders Dosyasından Alınan Temel Yapı ---
 class TekYonBagLis:
     data = None
     conn = None
